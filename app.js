@@ -2,7 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const session = require('express-session');
 const conectarDB = require('./config/db');
-const Usuario = require('./models/Usuario');
+const Usuario = require('./models/usuario');
 
 const app = express();
 

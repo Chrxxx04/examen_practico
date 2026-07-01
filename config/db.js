@@ -2,12 +2,12 @@ const mongoose = require('mongoose');
 
 const conectarDB = async () => {
     try {
-        // Intentamos conectarnos usando la variable de entorno
-        await mongoose.connect(process.env.MONGO_URI);
-        console.log('✅ Conexión exitosa a MongoDB Atlas');
+        // Conexión directa a tu MongoDB Atlas en internet
+        await mongoose.connect('mongodb+srv://chrstian:wUoBGQHC6AZ1ncx2@cluster0.wjuwkob.mongodb.net/examenDB?retryWrites=true&w=majority');
+        console.log('✅ Conexión exitosa a MongoDB Atlas en Internet');
     } catch (error) {
         console.error('❌ Error al conectar a la base de datos:', error.message);
-        process.exit(1); // Detiene la aplicación si falla
+        process.exit(1); 
     }
 };
 
