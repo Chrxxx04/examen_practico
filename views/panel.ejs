@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Control</title>
+</head>
+<body>
+    <h1>Bienvenido al Panel, <%= usuario %>!</h1>
+    <p>Conexión a MongoDB Atlas verificada de forma exitosa.</p>
+
+    <h3>Lista de Pendientes (Funcionalidad Adicional):</h3>
+    <ul>
+        <% tareas.forEach(tarea => { %>
+            <li><strong>[ID: <%= tarea.id %>]</strong> <%= tarea.item %></li>
+        <% }) %>
+    </ul>
+
+    <br>
+    <a href="/logout">Cerrar Sesión</a>
+</body>
+</html>
